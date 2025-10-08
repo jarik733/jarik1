@@ -1,0 +1,16 @@
+.venv/
+venv/
+
+_Pycache_
+*.рус
+*.руо
+*.log
+*.tmp
+
+.VScode/
+.idea/
+
+.DS_Store
+Thumbs.db
+
+logic.py
